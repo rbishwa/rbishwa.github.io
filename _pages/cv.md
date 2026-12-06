@@ -16,7 +16,7 @@ redirect_from:
   <p>Your browser can't display the PDF here. <a href="{{ base_path }}/files/Bishwa_Ranjan_Si_CV.pdf">Download the CV</a> instead.</p>
 </object>
 
-Bioengineer studying how physical cues in the tumor microenvironment, including fluid viscosity, confinement, stiffness, and electric fields, regulate cell migration, metabolism, immune crosstalk, and aging, using engineered 3D models, microfluidics, hydrogels, zebrafish xenografts, optogenetics, and live-cell imaging.
+Bioengineer studying how mechanical cues (fluid viscosity, shear stress, confinement, stiffness, and electric fields) regulate cell migration, metabolism, and immune crosstalk in the tumor microenvironment, and cellular senescence, using engineered 3D models, microfluidics, hydrogels, zebrafish xenografts, optogenetics, and live-cell imaging.
 
 Education
 ======
