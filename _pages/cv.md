@@ -32,7 +32,7 @@ Research experience
 * Engineered optogenetic constructs for targeted protein activation, recruitment, and degradation, with controlled expression and illumination for live-cell imaging.
 * Standardized assays across 2D cultures, microfluidic devices, collagen-embedded spheroids, and zebrafish xenografts, including tumor-cell injection at three zebrafish sites. Established quantitative measures of localization, tracking, velocity, direction reversal, and 3D dissemination.
 * Designed a microfluidic electrotaxis device to investigate confined cancer cell migration, contractility, and calcium signaling; work presented at conferences and developed into a manuscript in preparation.
-* First or co-first author on studies in *Science Advances* (accepted) and *Cell Research*; co-author in *Nature Cell Biology* (accepted), *Oncogene*, and *Cancer Research*.
+* First or co-first author on studies in *Science Advances* and *Cell Research*; co-author in *Nature Cell Biology* (accepted), *Oncogene*, and *Cancer Research*.
 
 **Indian Institute of Technology Kanpur**, India — 06/2020 – 05/2021  
 *Project Associate* | Advisor: Rahul Mangal, Ph.D.
@@ -59,39 +59,30 @@ Honors and awards
 
 Publications
 ======
-8 peer-reviewed publications and 2 accepted manuscripts; **\*** indicates first or co-first authorship.
+10 peer-reviewed publications; **\*** indicates first or co-first authorship.
 
-**Accepted**
-
-1. **Si BR**\*, Choudhury D\*, Bera K, Li Y, Stoletov K, Graziano G, Ceisel A, Gao J, Mehta P, Bustillo B, Tran A, Sen A, Hauf M, Ewald AJ, Lewis JD, Mumm JS, Sun SX, Konstantopoulos K. Extracellular fluid viscosity regulates cancer cell invasion via KCC4-dependent signaling. ***Science Advances***. **Accepted, 2026**.
-2. Amitrano A\*, Choudhury D\*, Ifemembi B, Afthinos A, Stoletov K, Yuan Q, Nath S, **Si BR**, Agarwal B, Graziano G, Gao J, Ceisel A, Hauf M, Sun SX, Ewald AJ, Valverde MA, Lewis JD, Mumm JS, Konstantopoulos K. Mechanochemical cues control the coupling of metabolic and migratory patterns in cancer. ***Nature Cell Biology***. **Accepted, 2026**. Preprint: bioRxiv 2026.08.21.746296. [doi:10.64898/2026.08.21.746296](https://doi.org/10.64898/2026.08.21.746296)
-
-**Peer-Reviewed Research Articles**
-
-{:start="3"}
+1. **Si BR**\*, Choudhury D\*, Bera K, Li Y, Stoletov K, Graziano G, Ceisel A, Gao J, Mehta P, Bustillo B, Tran A, Sen A, Hauf M, Ewald AJ, Lewis JD, Mumm JS, Sun SX, Konstantopoulos K. Extracellular fluid viscosity regulates cancer cell invasion via KCC4-dependent signaling. ***Science Advances***. **2026**. [doi:10.1126/sciadv.aej1667](https://doi.org/10.1126/sciadv.aej1667) (online on 9 Dec 2026)
+2. Amitrano A\*, Choudhury D\*, Ifemembi B, Afthinos A, Stoletov K, Yuan Q, Nath S, **Si BR**, Agarwal B, Graziano G, Gao J, Ceisel A, Hauf M, Sun SX, Ewald AJ, Valverde MA, Lewis JD, Mumm JS, Konstantopoulos K. Mechanochemical cues control the coupling of metabolic and migratory patterns in cancer. ***Nature Cell Biology***. **2026**. Preprint: bioRxiv 2026.08.21.746296. [doi:10.64898/2026.08.21.746296](https://doi.org/10.64898/2026.08.21.746296)
 3. Stoletov K, Karimian SS, Brown D, Amitrano A, **Si BR**, Verma VM, Gupta S, Bukhari AB, Lamb S, Konstantopoulos K, Wong GK, Lewis JD. Adrenomedullin 2 drives intratumoral cancer cell invasion, intravasation and metastasis. ***Oncogene*. 2026** Nov;45(45):4916-4926. [doi:10.1038/s41388-026-04012-3](https://doi.org/10.1038/s41388-026-04012-3). PMID: 42859189; PMCID: PMC13731145.
-4. Lee G, Wong C, Cho A, West JJ, Crawford AJ, Russo GC, **Si BR**, Kim J, Hoffner L, Jang C, Jung M, Leone RD, Konstantopoulos K, Ewald AJ, Wirtz D, Jeong S. E-cadherin induces serine synthesis to support progression and metastasis of breast cancer. ***Cancer Research*. 2024** Sep;84(17):2820-2835. [doi:10.1158/0008-5472.CAN-23-3082](https://doi.org/10.1158/0008-5472.CAN-23-3082). PMID: 38959339; PMCID: PMC11374473.
-5. Dwivedi P, **Si BR**, Pillai D, Mangal R. Solute induced jittery motion of self-propelled droplets. ***Physics of Fluids*. 2021** Feb;33(2):022103. [doi:10.1063/5.0038716](https://doi.org/10.1063/5.0038716).
-6. **Si BR**, Patel P, Mangal R. Self-propelled Janus colloids in shear flow. ***Langmuir*. 2020** Oct;36(40):11888-11898. [doi:10.1021/acs.langmuir.0c01924](https://doi.org/10.1021/acs.langmuir.0c01924). PMID: 32897720.
-
-**Methods, Reviews, Book Chapters, and Research Highlights**
-
-{:start="7"}
-7. **Si BR**\*, Choudhury D\*, Nath S\*, Konstantopoulos K. Galvanin: a molecular compass for bioelectric navigation. ***Cell Research*. 2026** Nov;36(11):837-838. [doi:10.1038/s41422-026-01279-9](https://doi.org/10.1038/s41422-026-01279-9). PMID: 42409928. (Research Highlight)
-8. **Si BR**, Yuan Q, Nath S, Agarwal B, Amitrano A, Choudhury D, Konstantopoulos K. Engineered in vitro platforms for mechanochemical control of cell migration. ***Cold Spring Harbor Perspectives in Biology*. 2025** Oct;17(10):a041795. [doi:10.1101/cshperspect.a041795](https://doi.org/10.1101/cshperspect.a041795). PMID: 40588325; PMCID: PMC12487712. (Book Chapter)
-9. Mistriotis P, Wisniewski EO, **Si BR**, Kalab P, Konstantopoulos K. Coordinated in confined migration: crosstalk between the nucleus and ion channel-mediated mechanosensation. ***Trends in Cell Biology*. 2024** Oct;34(10):809-825. [doi:10.1016/j.tcb.2024.01.001](https://doi.org/10.1016/j.tcb.2024.01.001). PMID: 38290913; PMCID: PMC11284253. (Review)
-10. **Si BR**, Mangal R. Morphology of nanoparticle-based polymer composites. In: *Nanoparticle-Based Polymer Composites*. Elsevier; **2022**. pp. 151-179. [doi:10.1016/B978-0-12-824272-8.00006-3](https://doi.org/10.1016/B978-0-12-824272-8.00006-3). (Book Chapter)
+4. **Si BR**\*, Choudhury D\*, Nath S\*, Konstantopoulos K. Galvanin: a molecular compass for bioelectric navigation. ***Cell Research*. 2026** Nov;36(11):837-838. [doi:10.1038/s41422-026-01279-9](https://doi.org/10.1038/s41422-026-01279-9). PMID: 42409928.
+5. **Si BR**, Yuan Q, Nath S, Agarwal B, Amitrano A, Choudhury D, Konstantopoulos K. Engineered in vitro platforms for mechanochemical control of cell migration. ***Cold Spring Harbor Perspectives in Biology*. 2025** Oct;17(10):a041795. [doi:10.1101/cshperspect.a041795](https://doi.org/10.1101/cshperspect.a041795). PMID: 40588325; PMCID: PMC12487712.
+6. Mistriotis P, Wisniewski EO, **Si BR**, Kalab P, Konstantopoulos K. Coordinated in confined migration: crosstalk between the nucleus and ion channel-mediated mechanosensation. ***Trends in Cell Biology*. 2024** Oct;34(10):809-825. [doi:10.1016/j.tcb.2024.01.001](https://doi.org/10.1016/j.tcb.2024.01.001). PMID: 38290913; PMCID: PMC11284253.
+7. Lee G, Wong C, Cho A, West JJ, Crawford AJ, Russo GC, **Si BR**, Kim J, Hoffner L, Jang C, Jung M, Leone RD, Konstantopoulos K, Ewald AJ, Wirtz D, Jeong S. E-cadherin induces serine synthesis to support progression and metastasis of breast cancer. ***Cancer Research*. 2024** Sep;84(17):2820-2835. [doi:10.1158/0008-5472.CAN-23-3082](https://doi.org/10.1158/0008-5472.CAN-23-3082). PMID: 38959339; PMCID: PMC11374473.
+8. **Si BR**, Mangal R. Morphology of nanoparticle-based polymer composites. In: *Nanoparticle-Based Polymer Composites*. Elsevier; **2022**. pp. 151-179. [doi:10.1016/B978-0-12-824272-8.00006-3](https://doi.org/10.1016/B978-0-12-824272-8.00006-3).
+9. Dwivedi P, **Si BR**, Pillai D, Mangal R. Solute induced jittery motion of self-propelled droplets. ***Physics of Fluids*. 2021** Feb;33(2):022103. [doi:10.1063/5.0038716](https://doi.org/10.1063/5.0038716).
+10. **Si BR**, Patel P, Mangal R. Self-propelled Janus colloids in shear flow. ***Langmuir*. 2020** Oct;36(40):11888-11898. [doi:10.1021/acs.langmuir.0c01924](https://doi.org/10.1021/acs.langmuir.0c01924). PMID: 32897720.
 
 **Preprints and Manuscripts Under Review**
 
 {:start="11"}
-11. Ge Z, Ni Q, Yan Y, Wu Y, **Si BR**, Fu J, Lin D, Konstantopoulos K, Li Y, Sun SX. Anionic lipid trafficking and cell mechanics regulate membrane electrical potential in non-excitable tissue cells. ***bioRxiv*. 2025**. [doi:10.1101/2025.11.25.690536](https://doi.org/10.1101/2025.11.25.690536). Under review at ***Nature Materials***.
-12. Sen A\*, **Si BR**\*, Choudhury D\*, Stoletov K, Agarwal B, Srivastava N, Nath S, Remmert J, Bera K, Ceisel A, Graziano G, Gao J, Wimalasena V, Hauf M, Lewis JD, Ewald AJ, Mumm JS, Konstantopoulos K. Viscous memory regulates cancer cell invasion in vitro and in vivo. **Submitted**.
-13. Amitrano A\*, Agarwal B\*, Choudhury D, **Si BR**, Sloan I, Konstantopoulos K. Rethinking tumor acidosis: driver, brake, or adaptive challenge? ***American Journal of Physiology - Cell Physiology***. **Invited review**.
+11. Sen A\*, **Si BR**\*, Choudhury D\*, Stoletov K, Agarwal B, Bera K, Srivastava N, Nath S, Remmert J, Ceisel A, Graziano G, Gao J, Wimalasena V, Hauf M, Lewis JD, Ewald AJ, Mumm JS, Konstantopoulos K. Viscous memory regulates cancer cell invasion in vitro and in vivo. Under review at ***Nature Communications***.
+12. Amitrano A\*, Agarwal B\*, Choudhury D, **Si BR**, Sloan I, Konstantopoulos K. Rethinking tumor acidosis: driver, brake, or adaptive challenge? Under review at ***American Journal of Physiology - Cell Physiology***.
+13. Ge Z, Ni Q, Yan Y, Wu Y, **Si BR**, Fu J, Lin D, Konstantopoulos K, Li Y, Sun SX. Anionic lipid trafficking and cell mechanics regulate membrane electrical potential in non-excitable tissue cells. ***bioRxiv*. 2025**. [doi:10.1101/2025.11.25.690536](https://doi.org/10.1101/2025.11.25.690536). Under review at ***Nature Materials***.
 
 **Manuscripts in Preparation**
 
-* Electric field-guided migration of confined cancer cells: roles of cellular contractility and calcium signaling.
+{:start="14"}
+14. **Si BR**, Choudhury D, Tuntithavornwat S, Nath S, Agarwal B, Amitrano A, Gao J, Ceisel A, Graziano G, Stoletov K, Hauf M, Lewis JD, Ewald AJ, Mumm JS, Konstantopoulos K. Electric field-guided migration of confined cancer cells: roles of cellular contractility and calcium signaling.
 
 Presentations
 ======
@@ -109,18 +100,6 @@ Presentations
 * **2025** — Extracellular fluid viscosity regulates distinct ion channel dynamics to enhance 3D cancer cell migration. *BMES* Annual Meeting, San Diego, CA.
 * **2025** — Electric field-guided migration of confined cancer cells: roles of cellular contractility and calcium signaling. *INBT Symposium*, Johns Hopkins University, Baltimore, MD.
 * **2024** — A microfluidic model for electrotaxis in tumor microenvironments: phenotypic modulations and calcium signaling. *BMES* Annual Meeting, Baltimore, MD.
-
-Research support
-======
-**Current**
-
-NIH/NCI R01 CA257647 (PI: K. Konstantopoulos) — 04/2021 – 03/2027  
-*Viscotaxis: Novel Cell Migration Mechanisms Regulated by Microenvironmental Viscosity*  
-Role: Graduate Research Assistant
-
-**Grant Development**
-
-* Contributed experimental data and grant writing to one funded NIH R01 and three additional NIH R01 applications, supporting studies of cancer cell behavior and therapeutic target discovery (PI: K. Konstantopoulos).
 
 Teaching experience
 ======
@@ -150,13 +129,13 @@ Professional service & development
 * **2026** — Judge, Undergraduate Student Poster Competition, *AIChE* Annual Meeting, Minneapolis, MN
 * **2015–17** — Academic Mentor for junior undergraduates, Institute Counselling Service (now Center for Mental Health and Wellbeing), *IIT Kanpur*
 
-Technical expertise
+Technical skills
 ======
-* **Hydrogels and Polymers:** Polyacrylamide hydrogel formulation (tunable stiffness), collagen gel embedding, gel rheology, polymer-nanoparticle composites, thin-film coating, microfluidic fabrication.
+* **Hydrogels, Polymers, and Tissue Engineering:** Polyacrylamide hydrogel formulation (tunable extracellular matrix stiffness), collagen gel embedding, engineered 3D in vitro models, gel rheology, polymer-nanoparticle composites, thin-film coating, microfluidic device fabrication.
 * **Sample Preparation:** Mammalian cell culture, 3D tumor spheroids, immunofluorescence, zebrafish xenograft microinjection and imaging.
-* **Microscopy:** Confocal and live-cell imaging, fluorescence lifetime imaging (FLIM), traction force microscopy, optogenetics, SEM, optical microscopy, acquisition optimization.
+* **Microscopy:** Live-cell confocal imaging, calcium imaging with genetically encoded calcium indicators (GECIs), optogenetics and live-cell optical stimulation, laser ablation, fluorescence lifetime imaging (FLIM), traction force microscopy, SEM, optical microscopy, acquisition optimization.
 * **Image and Data Analysis:** Python, MATLAB, Fiji/ImageJ, IMARIS, GraphPad Prism; segmentation, cell tracking, line-scan, polarization, and reproducibility analysis.
-* **Molecular Biology:** Lentiviral transduction, plasmid design, RNAi, CRISPR, RT-qPCR, Western blot, flow cytometry.
+* **Molecular Biology:** Lentiviral transduction and stable cell line validation, plasmid design, RNAi, CRISPR knockouts, RT-qPCR, Western blot, flow cytometry.
 * **Metabolism Assays:** Seahorse analysis, mitochondrial isolation/transplantation, metabolic biosensors.
 
 References
