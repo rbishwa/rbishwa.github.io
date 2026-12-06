@@ -16,9 +16,11 @@ redirect_from:
   <p>Your browser can't display the PDF here. <a href="{{ base_path }}/files/Bishwa_Ranjan_Si_CV.pdf">Download the CV</a> instead.</p>
 </object>
 
+Bioengineer studying how physical cues in the tumor microenvironment, including fluid viscosity, confinement, stiffness, and electric fields, regulate cell migration, metabolism, immune crosstalk, and aging, using engineered 3D models, microfluidics, hydrogels, zebrafish xenografts, optogenetics, and live-cell imaging.
+
 Education
 ======
-* **Ph.D., Chemical & Biomolecular Engineering**, Johns Hopkins University, MD — 2021 – Expected 12/2026
+* **Ph.D., Chemical & Biomolecular Engineering**, Johns Hopkins University, MD — 09/2021 – Expected 01/2027
 * **B.S. and M.S., Chemical Engineering**, Indian Institute of Technology Kanpur, India — 2014 – 2019
 
 Research experience
