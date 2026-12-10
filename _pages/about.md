@@ -17,7 +17,7 @@ My work appears in *Science Advances*, *Nature Cell Biology* and *Cancer Researc
 
 Highlights
 ------
-* **2026**: *Extracellular Fluid Viscosity Regulates Cancer Cell Invasion Through KCC4-Dependent Signaling* accepted in *Science Advances* (first author).
+* **2026**: *[Extracellular Fluid Viscosity Regulates Cancer Cell Invasion via KCC4-Dependent Signaling](https://doi.org/10.1126/sciadv.aej1667)* published in *Science Advances* (first author).
 * **2026**: Co-authored work accepted in *Nature Cell Biology*.
 * **2026**: Oral presentations at the BMES Annual Meeting (Orlando, FL) and the AIChE Annual Meeting (Minneapolis, MN).
 * **2025**: Oral presentation at the AIChE Annual Meeting and poster at the BMES Annual Meeting.
