@@ -22,27 +22,5 @@
 <div class="page__footer-copyright">
   &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}, {{ site.data.ui-text[site.locale].powered_by | default: "Powered by" }} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
   Site last updated {{ "now" | date: '%Y-%m-%d' }}, <a href="/sitemap/" style="text-transform: uppercase;">{{ site.data.ui-text[site.locale].site_map | default: "Sitemap" }}</a><br />
-  <span id="visitor-counter" style="display:none;"><i class="fa fa-fw fa-eye" aria-hidden="true"></i> Visitors: <span id="visitor-count"></span></span>
+  <img id="visitor-counter" src="https://countapi.mileshilliard.com/api/v1/hit/site_visits_94da6f6b26b0/shield?text=Visitors&style=flat&bgcolor=494e52&textcolor=ffffff" alt="Visitor count" style="margin-top:6px; height:20px;" onerror="this.style.display='none'" />
 </div>
-
-<script>
-  // Visitor counter: counts each browser once per session (not every page click).
-  (function () {
-    var api = "https://countapi.mileshilliard.com/api/v1/";
-    var key = "site_visits_94da6f6b26b0";
-    var isLocal = /^(localhost|127\.0\.0\.1|0\.0\.0\.0)$/.test(location.hostname);
-    var counted = false;
-    try { counted = sessionStorage.getItem("visitorCounted") === "1"; } catch (e) {}
-    var action = (counted || isLocal) ? "get/" : "hit/";
-    fetch(api + action + key)
-      .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
-      .then(function (d) {
-        if (action === "hit/") { try { sessionStorage.setItem("visitorCounted", "1"); } catch (e) {} }
-        var n = parseInt(d.value, 10);
-        if (isNaN(n)) return;
-        document.getElementById("visitor-count").textContent = n.toLocaleString();
-        document.getElementById("visitor-counter").style.display = "inline";
-      })
-      .catch(function () { /* hide counter if the service is unreachable */ });
-  })();
-</script>
