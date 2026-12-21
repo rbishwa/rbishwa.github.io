@@ -20,7 +20,7 @@ Bioengineer studying how mechanical cues (fluid viscosity, shear stress, confine
 
 Education
 ======
-* **Ph.D., Chemical & Biomolecular Engineering**, Johns Hopkins University, MD — 09/2021 – Expected 01/2027
+* **Ph.D., Chemical & Biomolecular Engineering**, Johns Hopkins University, MD — 09/2021 – Expected 02/2027
 * **B.S. and M.S., Chemical Engineering**, Indian Institute of Technology Kanpur, India — 2014 – 2019
 
 Research experience
@@ -61,10 +61,10 @@ Honors and awards
 
 Publications
 ======
-10 peer-reviewed publications; **\*** indicates first or co-first authorship.
+10 publications; **\*** indicates first or co-first authorship.
 
 1. **Si BR**\*, Choudhury D\*, Bera K, Li Y, Stoletov K, Graziano G, Ceisel A, Gao J, Mehta P, Bustillo B, Tran A, Sen A, Hauf M, Ewald AJ, Lewis JD, Mumm JS, Sun SX, Konstantopoulos K. Extracellular fluid viscosity regulates cancer cell invasion via KCC4-dependent signaling. ***Science Advances***. **2026** Dec;12(50):eaej1667. [doi:10.1126/sciadv.aej1667](https://doi.org/10.1126/sciadv.aej1667). PMID: 43159483; PMCID: PMC13850545.
-2. Amitrano A\*, Choudhury D\*, Ifemembi B, Afthinos A, Stoletov K, Yuan Q, Nath S, **Si BR**, Agarwal B, Graziano G, Gao J, Ceisel A, Hauf M, Sun SX, Ewald AJ, Valverde MA, Lewis JD, Mumm JS, Konstantopoulos K. Mechanochemical cues control the coupling of metabolic and migratory patterns in cancer. ***Nature Cell Biology***. **2026**. Preprint: bioRxiv 2026.08.21.746296. [doi:10.64898/2026.08.21.746296](https://doi.org/10.64898/2026.08.21.746296)
+2. Amitrano A\*, Choudhury D\*, Ifemembi B, Afthinos A, Stoletov K, Yuan Q, Nath S, **Si BR**, Agarwal B, Graziano G, Gao J, Ceisel A, Hauf M, Sun SX, Ewald AJ, Valverde MA, Lewis JD, Mumm JS, Konstantopoulos K. Mechanochemical cues control the coupling of metabolic and migratory patterns in cancer. ***Nature Cell Biology***. **2026 (accepted)**. Preprint: bioRxiv 2026.08.21.746296. [doi:10.64898/2026.08.21.746296](https://doi.org/10.64898/2026.08.21.746296)
 3. Stoletov K, Karimian SS, Brown D, Amitrano A, **Si BR**, Verma VM, Gupta S, Bukhari AB, Lamb S, Konstantopoulos K, Wong GK, Lewis JD. Adrenomedullin 2 drives intratumoral cancer cell invasion, intravasation and metastasis. ***Oncogene*. 2026** Nov;45(45):4916-4926. [doi:10.1038/s41388-026-04012-3](https://doi.org/10.1038/s41388-026-04012-3). PMID: 42859189; PMCID: PMC13731145.
 4. **Si BR**\*, Choudhury D\*, Nath S\*, Konstantopoulos K. Galvanin: a molecular compass for bioelectric navigation. ***Cell Research*. 2026** Nov;36(11):837-838. [doi:10.1038/s41422-026-01279-9](https://doi.org/10.1038/s41422-026-01279-9). PMID: 42409928.
 5. **Si BR**, Yuan Q, Nath S, Agarwal B, Amitrano A, Choudhury D, Konstantopoulos K. Engineered in vitro platforms for mechanochemical control of cell migration. ***Cold Spring Harbor Perspectives in Biology*. 2025** Oct;17(10):a041795. [doi:10.1101/cshperspect.a041795](https://doi.org/10.1101/cshperspect.a041795). PMID: 40588325; PMCID: PMC12487712.
@@ -74,10 +74,10 @@ Publications
 9. Dwivedi P, **Si BR**, Pillai D, Mangal R. Solute induced jittery motion of self-propelled droplets. ***Physics of Fluids*. 2021** Feb;33(2):022103. [doi:10.1063/5.0038716](https://doi.org/10.1063/5.0038716).
 10. **Si BR**, Patel P, Mangal R. Self-propelled Janus colloids in shear flow. ***Langmuir*. 2020** Oct;36(40):11888-11898. [doi:10.1021/acs.langmuir.0c01924](https://doi.org/10.1021/acs.langmuir.0c01924). PMID: 32897720.
 
-**Preprints and Manuscripts Under Review**
+**Preprints and Manuscripts Under Review / Submitted**
 
 {:start="11"}
-11. Sen A\*, **Si BR**\*, Choudhury D\*, Stoletov K, Agarwal B, Bera K, Srivastava N, Nath S, Remmert J, Ceisel A, Graziano G, Gao J, Wimalasena V, Hauf M, Lewis JD, Ewald AJ, Mumm JS, Konstantopoulos K. Viscous memory regulates cancer cell invasion in vitro and in vivo. Under review at ***Nature Communications***.
+11. Sen A\*, **Si BR**\*, Choudhury D\*, Stoletov K, Agarwal B, Bera K, Srivastava N, Nath S, Remmert J, Ceisel A, Graziano G, Gao J, Wimalasena V, Hauf M, Lewis JD, Ewald AJ, Mumm JS, Konstantopoulos K. Viscous memory regulates cancer cell invasion in vitro and in vivo. Submitted to ***Nature Communications***.
 12. Amitrano A\*, Agarwal B\*, Choudhury D, **Si BR**, Sloan I, Konstantopoulos K. Rethinking tumor acidosis: driver, brake, or adaptive challenge? Under review at ***American Journal of Physiology - Cell Physiology***.
 13. Ge Z, Ni Q, Yan Y, Wu Y, **Si BR**, Fu J, Lin D, Konstantopoulos K, Li Y, Sun SX. Anionic lipid trafficking and cell mechanics regulate membrane electrical potential in non-excitable tissue cells. ***bioRxiv*. 2025**. [doi:10.1101/2025.11.25.690536](https://doi.org/10.1101/2025.11.25.690536). Under review at ***Nature Materials***.
 
